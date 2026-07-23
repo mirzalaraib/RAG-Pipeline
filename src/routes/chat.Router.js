@@ -1,0 +1,9 @@
+const express = require("express");
+
+const router = express.Router();
+
+const chatController = require("../controllers/chat.Controller");
+
+router.post("/", chatController.askQuestion);
+
+module.exports = router;
